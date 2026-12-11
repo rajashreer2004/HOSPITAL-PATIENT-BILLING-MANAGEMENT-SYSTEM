@@ -1,5 +1,4 @@
-::: {align="center"}
-```{=html}
+
 <h1 style="font-size:28px; color:#17365D;">
 ```
 🏥 Hospital Patient & Billing Management
@@ -42,17 +41,19 @@ collections, and patient records.
 
 ## 🖼️ Dashboard Preview
 
-```{=html}
+
 <p align="center">
 ```
-`<img width="760" alt="Hospital billing dashboard showing KPI cards and charts" src="https://github.com/user-attachments/assets/37be409b-3cb1-441b-9f1a-2ccd92663c62" />`{=html}
+`<img width="760" alt="Hospital billing dashboard showing KPI cards and charts" src="<img width="988" height="672" alt="Screenshot 2026-12-11 221309" src="https://github.com/user-attachments/assets/4506e48f-d8ac-471d-a521-8c159152e68a" />
+https://github.com/user-attachments/assets/37be409b-3cb1-441b-9f1a-2ccd92663c62" />`{=html}
 ```{=html}
 </p>
 ```
 ```{=html}
 <p align="center">
 ```
-`<img width="850" alt="Hospital billing dashboard analysis view" src="https://github.com/user-attachments/assets/3fae65ea-c5d6-4e67-9721-01dee76af9c9" />`{=html}
+`<img width="850" alt="Hospital billing dashboard analysis view" src="<img width="1367" height="497" alt="Screenshot 2026-12-11 221201" src="https://github.com/user-attachments/assets/05fa59fc-1718-416d-ba16-742fdefc826e" />
+" />`{=html}
 ```{=html}
 </p>
 ```
@@ -103,7 +104,7 @@ collections, and patient records.
 
 ## 🔄 Project Workflow
 
-``` mermaid
+
 flowchart LR
     A[Raw Billing and Reference Data] --> B[Power Query Cleaning]
     B --> C[Merge Patient, Doctor and Service Data]
