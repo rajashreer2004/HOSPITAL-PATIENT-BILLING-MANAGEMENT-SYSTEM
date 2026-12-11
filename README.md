@@ -1,4 +1,3 @@
-<div align="center">
 🏥 Hospital Patient & Billing Management
 Advanced Excel • Data Analytics • Interactive Dashboard
 
