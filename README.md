@@ -1,211 +1,142 @@
 
-<h1 style="font-size:28px; color:#17365D;">
-```
-🏥 Hospital Patient & Billing Management
-```{=html}
-</h1>
-```
-`<strong>`{=html}Advanced Excel · Data Analytics · Interactive
-Dashboard`</strong>`{=html}
+# 🏥 Hospital Patient & Billing Management
 
-```{=html}
-<p>
-```
-An Excel-based solution for analysing hospital billing, revenue,
-collections, and patient records.
-```{=html}
-</p>
-```
-:::
+**Advanced Excel Project | Data Analytics | Interactive Dashboard**
 
-------------------------------------------------------------------------
+An Excel-based project for analysing hospital billing, revenue, collections, and patient records.
 
-## 📊 Project at a Glance
+---
 
-  -----------------------------------------------------------------------
-  Item                                Details
-  ----------------------------------- -----------------------------------
-  Project type                        Advanced Microsoft Excel
+## 📊 Project Overview
 
-  Dataset                             492 billing records
+| Details | Information |
+|---|---|
+| Project Type | Advanced Excel |
+| Dataset | 492 Billing Records |
+| Tools | Excel 365, Power Query |
+| Dashboard | 8 KPI Cards |
+| Charts | 4 PivotCharts |
+| Filters | 5 Interactive Slicers |
 
-  Main tools                          Excel 365, Power Query,
-                                      PivotTables, PivotCharts
+---
 
-  Dashboard                           8 KPI cards, 4 PivotCharts, 5
-                                      slicers
+## 🖼️ Dashboard Screenshots
 
-  Analysis                            Billing, revenue, collections,
-                                      balances, and payment status
-  -----------------------------------------------------------------------
+### 1. Main Dashboard
 
-## 🖼️ Dashboard Preview
+<img width="988" height="672" alt="Screenshot 2026-12-11 221309" src="https://github.com/user-attachments/assets/1b4a3364-665b-431e-bab1-8f6ce1d74e96" />
 
 
-<p align="center">
-```
-`<img width="760" alt="Hospital billing dashboard showing KPI cards and charts" src="<img width="988" height="672" alt="Screenshot 2026-12-11 221309" src="https://github.com/user-attachments/assets/4506e48f-d8ac-471d-a521-8c159152e68a" />
-https://github.com/user-attachments/assets/37be409b-3cb1-441b-9f1a-2ccd92663c62" />`{=html}
-```{=html}
-</p>
-```
-```{=html}
-<p align="center">
-```
-`<img width="850" alt="Hospital billing dashboard analysis view" src="<img width="1367" height="497" alt="Screenshot 2026-12-11 221201" src="https://github.com/user-attachments/assets/05fa59fc-1718-416d-ba16-742fdefc826e" />
-" />`{=html}
-```{=html}
-</p>
-```
+
+
+### 2. Dashboard Charts and Analysis
+
+<img width="1367" height="497" alt="Screenshot 2026-12-11 221201" src="https://github.com/user-attachments/assets/ff88dc44-8fbc-4088-ac2f-44de0fced8c2" />
+
+
+
+
+
+### 3. Interactive Slicers
+
+<img width="1366" height="545" alt="Screenshot 2026-12-11 221230" src="https://github.com/user-attachments/assets/a777e601-3a48-4dc5-87b4-bc09377742ce" />
+
+
+
+### 4. Statistical Analysis
+
+<img width="526" height="297" alt="Screenshot 2026-12-11 221656" src="https://github.com/user-attachments/assets/78ca26c7-db76-466e-99ad-85a9f5b39ccf" />
+
+
+
+
+---
+
 ## ✨ Key Features
 
-  -----------------------------------------------------------------------
-  Feature                             Description
-  ----------------------------------- -----------------------------------
-  Data cleaning                       Clean and merge billing, patient,
-                                      doctor, and service data using
-                                      Power Query.
-
-  Billing analysis                    Calculate gross amounts, discounts,
-                                      net bills, payments, balances, and
-                                      payment status.
-
-  KPI dashboard                       Monitor billing records, unique
-                                      patients, net revenue, collections,
-                                      outstanding balance, average bill,
-                                      median bill, and collection rate.
-
-  Interactive charts                  Compare department revenue and
-                                      collections, doctor revenue,
-                                      service revenue, and payment
-                                      status.
-
-  Slicers                             Filter by department, doctor,
-                                      payment status, payment method, and
-                                      billing month.
-
-  Statistical analysis                Summarise billing data using
-                                      descriptive statistics.
-
-  Duplicate checking                  Use the `Remove Duplicates` macro
-                                      as part of the raw billing
-                                      data-cleaning process.
-  -----------------------------------------------------------------------
+- Data cleaning and merging using Power Query.
+- Duplicate removal using a macro.
+- Billing and payment calculations.
+- Statistical analysis.
+- KPI dashboard.
+- Interactive PivotCharts and slicers.
 
 ## 🧰 Tools Used
 
--   **Microsoft Excel 365** -- workbook, formulas, PivotTables, charts,
-    and dashboard.
--   **Power Query** -- cleaning, transforming, and merging source
-    tables.
--   **Excel formulas** -- billing calculations and KPI measures.
--   **VBA macro** -- duplicate-removal workflow.
--   **GitHub** -- project files and documentation.
+- Microsoft Excel 365
+- Power Query
+- Excel Formulas
+- PivotTables
+- PivotCharts
+- VBA Macro
+- GitHub
 
 ## 🔄 Project Workflow
 
-
-flowchart LR
-    A[Raw Billing and Reference Data] --> B[Power Query Cleaning]
-    B --> C[Merge Patient, Doctor and Service Data]
-    C --> D[Calculated Billing Fields]
-    D --> E[PivotTables and Statistical Analysis]
-    E --> F[Interactive Dashboard]
-```
-
-## 🧮 Main Billing Calculations
-
-  Field             Calculation
-  ----------------- ------------------------------------------
-  Gross Amount      Quantity × Unit Price
-  Discount Amount   Gross Amount × Discount Percentage
-  Net Bill          Gross Amount − Discount Amount
-  Balance           Net Bill − Amount Paid
-  Collection Rate   Total Amount Paid ÷ Total Net Bill × 100
+1. Import raw billing and reference data.
+2. Clean and remove duplicate records.
+3. Merge tables using Power Query.
+4. Calculate billing amounts and balances.
+5. Perform statistical analysis.
+6. Create PivotTables and PivotCharts.
+7. Build the interactive dashboard.
 
 ## 📈 Dashboard Components
 
-**KPI cards** - Total Billing Records - Unique Patients - Net Revenue -
-Total Collection - Outstanding Balance - Average Bill - Median Bill -
-Collection Rate
+**KPI Cards**
+- Total Billing Records
+- Unique Patients
+- Net Revenue
+- Total Collection
+- Outstanding Balance
+- Average Bill
+- Median Bill
+- Collection Rate
 
-**PivotCharts** 1. Department Revenue & Collection 2. Doctor-wise
-Revenue 3. Service-wise Revenue 4. Payment Status Breakdown
+**PivotCharts**
+- Department Revenue & Collection
+- Doctor-wise Revenue
+- Service-wise Revenue
+- Payment Status Breakdown
 
-**Slicers** - Department - Doctor - Payment Status - Payment Method -
-Billing Month
+**Slicers**
+- Department
+- Doctor
+- Payment Status
+- Payment Method
+- Billing Month
 
-## 📁 Workbook Contents
+## 📁 Workbook Sheets
 
-  Worksheet                      Purpose
-  ------------------------------ ---------------------------------------------
-  `Raw_Billing`                  Original billing transactions
-  `CleanBilling`                 Cleaned billing data
-  `Raw_Patients`                 Patient reference data
-  `Raw_Doctors`                  Doctor reference data
-  `Raw_Services`                 Service reference data
-  `CleanDoctors`                 Cleaned doctor reference data
-  `Hospital_Complete_Data (2)`   Merged dataset used for analysis
-  `Pivot_Analysis`               PivotTables for grouped analysis
-  `KPI_Analysis`                 KPI calculations and supporting PivotTables
-  `Statistical_Analysis`         Descriptive statistical measures
-  `Dashboard`                    KPI cards, PivotCharts, and slicers
+1. Raw_Billing
+2. CleanBilling
+3. Raw_Patients
+4. Raw_Doctors
+5. Raw_Services
+6. CleanDoctors
+7. Hospital_Complete_Data
+8. Pivot_Analysis
+9. KPI_Analysis
+10. Statistical_Analysis
+11. Dashboard
 
 ## 🚀 How to Use
 
-1.  Download or clone this repository.
-2.  Open the Excel workbook in **Microsoft Excel desktop**.
-3.  Select **Data → Refresh All**.
-4.  Clear any existing slicer selections to view the full dataset.
-5.  Open the **Dashboard** sheet.
-6.  Use the slicers to explore the billing data and charts.
+1. Download the Excel workbook.
+2. Open it in Microsoft Excel desktop.
+3. Select **Data → Refresh All**.
+4. Clear existing slicer filters.
+5. Open the Dashboard sheet.
+6. Explore the charts and KPIs.
 
-## ⚠️ Notes and Limitations
+## ⚠️ Important Notes
 
--   Refresh the workbook and verify PivotTable results before using
-    dashboard figures in a final submission.
--   The median and collection-rate calculations may show overall rather
-    than slicer-filtered results.
--   Some blank or unmatched source values may remain and should be
-    reviewed.
--   The supplied `.xlsx` file does not contain embedded VBA code.
-    Include an `.xlsm` workbook or exported `.bas` module separately if
-    the macro is required for evaluation.
--   This is an academic Excel project, not a live hospital information
-    or payment-processing system.
--   Only publish datasets that you are permitted to share. Do not upload
-    identifiable patient information to a public repository.
+- Refresh and verify PivotTables before using dashboard results.
+- Some blank or unmatched values may remain.
+- The `.xlsx` file does not store VBA code. Submit an `.xlsm` or `.bas` file separately if required.
+- This is an academic project, not a live hospital management system.
+- Do not upload identifiable patient information to a public repository.
 
-## 📂 Repository Structure
 
-``` text
-Hospital-Patient-Billing-Management/
-├── Excel/
-│   └── Final_Workbook.xlsx
-├── Dataset/
-│   └── Approved_Datasets/
-├── Screenshots/
-│   ├── Dashboard.png
-│   ├── Dashboard_Charts.png
-│   └── Statistical_Analysis.png
-├── Macros/
-│   └── RemoveDuplicates.bas
-├── Documentation/
-│   ├── Project_Report.docx
-│   └── Project_Report.pdf
-└── README.md
-```
 
-## 👤 Project Details
-
--   **Student:** \[Your Name\]
--   **Course / Programme:** \[Your Course\]
--   **Institution:** \[Your Institution\]
--   **GitHub Repository:** \[Repository URL\]
-
-------------------------------------------------------------------------
-
-::: {align="center"}
-`<sub>`{=html}Hospital Patient & Billing Management · Advanced Excel
-Project`</sub>`{=html}
-:::
+**Hospital Patient & Billing Management | Advanced Excel Project**
